@@ -1,0 +1,13 @@
+
+Zaman Ali
+
+## ✅ `requirements.txt`
+
+```txt
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+openpyxl
